@@ -27,12 +27,8 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
 </div>
 
 💡 **Specialized Skills**
-- 🗣 **Natural Language Processing (NLP)** – Text classification, sentiment analysis, topic modeling
-- 🎯 **Recommendation Systems** – Collaborative filtering, content-based filtering, hybrid models
-- 🤖 **Machine Learning Models** – Classification, regression, clustering, time series forecasting
-- 🔌 **API Integration** – REST APIs, third-party data sources, authentication
+- 🤖 **Data Science,Machine Learning,AI,AI Agents**
 
----
 
 📊 **GitHub Stats**
 
@@ -58,17 +54,12 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
 ---
 
 🌱 **Currently Learning**
-- Model deployment with Docker & Streamlit
-- Advanced SQL for data wrangling
-- Deep learning foundations
-
+Agentic AI, AWS 
 ---
 
 📬 **Let’s Connect**
 - 🌐 [LinkedIn](https://www.linkedin.com/in/raphael-muthenya/)
-- 📧 [Email Me](mailto:vcmuthenya@gmail.com)
-
----
-
-🧠 *"In data we trust, in insights we act."*
+- 📧 [Email Me](mailto:vcmuthenya@gmail.com),
+- 📧 [or](mailto:raphmuthenya@gmail.com),
+    
 
