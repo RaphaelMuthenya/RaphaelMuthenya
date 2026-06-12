@@ -43,13 +43,6 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
 
 ---
 
-📂 **Recent Projects & Activity**
-
-<div align="center">
-  <a href="https://github.com/RaphaelMuthenya">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaphaelMuthenya&theme=react-dark" alt="Activity Graph"/>
-  </a>
-</div>
 
 📬 **Let’s Connect**
 - 🌐 [LinkedIn](https://www.linkedin.com/in/raphael-muthenya/)
