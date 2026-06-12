@@ -27,7 +27,7 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
 </div>
 
 💡 **Specialized Skills**
-- 🤖 **Data Science,Machine Learning,AI,AI Agents**
+- 🤖 **Data Science,Machine Learning,Agentic AI**
 
 
 📊 **GitHub Stats**
@@ -50,12 +50,6 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=RaphaelMuthenya&theme=react-dark" alt="Activity Graph"/>
   </a>
 </div>
-
----
-
-🌱 **Currently Learning**
-Agentic AI, AWS 
----
 
 📬 **Let’s Connect**
 - 🌐 [LinkedIn](https://www.linkedin.com/in/raphael-muthenya/)
