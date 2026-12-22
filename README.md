@@ -30,20 +30,6 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
 - 🤖 **Data Science,Machine Learning,Agentic AI**
 
 
-📊 **GitHub Stats**
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RaphaelMuthenya&show_icons=true&theme=tokyonight" alt="GitHub stats" height="180"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RaphaelMuthenya&theme=tokyonight" alt="GitHub streak" height="180"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RaphaelMuthenya&layout=compact&theme=tokyonight" alt="Top Languages" height="150"/>
-</div>
-
----
-
-
 📬 **Let’s Connect**
 - 🌐 [LinkedIn](https://www.linkedin.com/in/raphael-muthenya/)
 - 📧 [Email Me](mailto:vcmuthenya@gmail.com),
