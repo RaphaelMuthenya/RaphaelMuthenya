@@ -5,7 +5,9 @@
 
 🌟 **About Me**  
 AI/ML Engineer & Data Scientist Building Intelligent Solutions
+
 B.Sc. Electrical Engineering
+
 Technical Leader
 
 <div align="center">
