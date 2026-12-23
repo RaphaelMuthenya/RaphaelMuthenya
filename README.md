@@ -1,5 +1,5 @@
 <h1 align="center">Hi there, I'm Raphael Muthenya 👋</h1>
-<h3 align="center">AI/ML Engineer & Data Scientis.</h3>
+<h3 align="center">AI/ML Engineer & Data Scientist.</h3>
 
 ---
 
