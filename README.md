@@ -4,7 +4,9 @@
 ---
 
 🌟 **About Me**  
-AI/ML Engineer & Data Scientist Building Intelligent Solutions| B.Sc. Electrical Engineering | Technical Leader
+AI/ML Engineer & Data Scientist Building Intelligent Solutions
+B.Sc. Electrical Engineering
+Technical Leader
 
 <div align="center">
   <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300" alt="Coding GIF"/>
