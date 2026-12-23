@@ -1,10 +1,10 @@
 <h1 align="center">Hi there, I'm Raphael Muthenya 👋</h1>
-<h3 align="center">A data scientist who sees stories in spreadsheets and magic in models.</h3>
+<h3 align="center">AI/ML Engineer & Data Scientis.</h3>
 
 ---
 
 🌟 **About Me**  
-I'm a data enthusiast on a mission to make sense of the world — one dataset at a time. Whether I'm wrangling messy data, visualizing trends, or building machine learning models, I'm in my element when I'm knee-deep in code and curiosity.
+AI/ML Engineer & Data Scientist Building Intelligent Solutions| B.Sc. Electrical Engineering | Technical Leader
 
 <div align="center">
   <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="300" alt="Coding GIF"/>
@@ -15,19 +15,15 @@ I'm a data enthusiast on a mission to make sense of the world — one dataset at
 🚀 **Tech Stack**
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/Numpy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-3B4D54?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" />
+<img src="https://img.shields.io/badge/Applied_ML_%26_AI_Systems-0F172A?style=for-the-badge" />
+<img src="https://img.shields.io/badge/RAG_%26_Vector_Search-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Statistical_Inference-1D4ED8?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data_Pipelines_%26_SQL-312E81?style=for-the-badge" />
+<img src="https://img.shields.io/badge/MLOps_%26_Cloud-0D9488?style=for-the-badge" />
 </div>
 
 💡 **Specialized Skills**
-- 🤖 **Data Science,Machine Learning,Agentic AI**
+- 🤖 **Data Science,Machine Learning,AI Agents,AI Engineering**
 
 
 📬 **Let’s Connect**
